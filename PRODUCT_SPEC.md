@@ -1,7 +1,7 @@
 # Tandemove — Product Requirements & Functional Specification
 
 **Document:** Product Requirements Document (PRD) and Functional Specification  
-**Version:** 1.2  
+**Version:** 1.3  
 **Status:** Draft for product, design and engineering review  
 **Product:** Tandemove  
 **Tagline:** Better together. Stronger every day.  
@@ -147,7 +147,7 @@ Users must be able to create an account using an email address or supported phon
 Users must confirm they are at least 18 years old. Underage accounts must not be permitted.
 
 **FR-003 — Verification (P0)**  
-Users must verify the selected email or phone channel before using discovery and messaging.
+Users must verify the selected email or phone channel before sending connection requests, accepting requests or messaging. Unverified users may browse discovery profiles in read-only mode after completing the minimum account and age-eligibility steps.
 
 **FR-004 — Session management (P0)**  
 Users must be able to sign out. Authentication sessions must be handled securely.
@@ -168,7 +168,8 @@ Users must provide the minimum information required to generate useful recommend
 Required profile fields:
 - Display name.
 - Age or age band, subject to privacy design.
-- Profile photo or approved avatar.
+- A genuine, recent photo of the user (mandatory; avatars, stock images and images of other people are not permitted).
+- Completed photo-based identity verification (mandatory before connecting or messaging).
 - City or broad area.
 - Fitness goal(s).
 - Preferred activity or training type.
@@ -184,6 +185,9 @@ Optional fields:
 - Languages.
 - Short introduction.
 
+**FR-006A — Photo verification and interaction eligibility (P0)**  
+Users must complete a photo-based verification process that checks a live selfie against their submitted profile photo. Successful users receive a visible verified badge. Verification status must be recorded and enforced server-side.
+
 **FR-007 — Profile editing (P0)**  
 Users can edit their profile and preferences at any time.
 
@@ -195,6 +199,10 @@ Collect only information needed for discovery, safety and the service. Do not ex
 
 **Acceptance criteria**
 - A user can save a partial profile and see which required fields remain.
+- Users can browse eligible discovery profiles before photo verification, but cannot send or accept connection requests, become an active connection, or send messages until photo verification is successful.
+- Only photo-verified users can be shown as connectable profiles in discovery.
+- Verification failure or pending status provides a clear retry or support path and does not expose the verification selfie publicly.
+- The verified badge indicates completion of the platform's photo check; it must not be presented as a guarantee of a user's character, safety or background.
 - Changes to matching preferences are reflected in subsequent recommendations.
 - A paused or hidden profile is excluded from new discovery results.
 
@@ -270,7 +278,7 @@ Explicit user preferences must be treated as eligibility constraints, not merely
 ### 7.5 Connection requests and mutual matching
 
 **FR-019 — Send request (P0)**  
-A user can send a connection request to an eligible profile.
+A user can send a connection request to an eligible profile only after completing required email/phone and photo verification. The recipient must also be photo-verified.
 
 **FR-020 — Request state (P0)**  
 Requests support pending, accepted, declined, withdrawn and expired states.
@@ -282,7 +290,7 @@ A mutual connection is created only when the recipient accepts a pending request
 Users cannot create duplicate active requests for the same pair and direction.
 
 **FR-023 — Request controls (P0)**  
-Recipients can accept or decline. Senders can withdraw pending requests.
+Recipients can accept or decline only after completing required email/phone and photo verification. Senders can withdraw pending requests.
 
 **Acceptance criteria**
 - Messaging is unavailable before a mutual connection is established.
@@ -293,7 +301,7 @@ Recipients can accept or decline. Senders can withdraw pending requests.
 ### 7.6 Messaging
 
 **FR-024 — One-to-one messaging (P0)**  
-Mutually connected users can exchange text messages.
+Mutually connected users can exchange text messages only while both accounts meet the required email/phone and photo-verification status. Unverified users cannot initiate or continue messaging.
 
 **FR-025 — Message status (P1)**  
 Support sent and delivered states. Read receipts are not required for MVP.
@@ -305,7 +313,8 @@ Users can block and report another user from the conversation.
 Provide a reminder not to share sensitive personal information and to meet in public places for first in-person workouts.
 
 **Acceptance criteria**
-- Only mutual connections can message.
+- Only mutual connections whose members both meet verification requirements can message.
+- Server-side checks prevent unverified accounts from sending or accepting requests or sending messages, including through direct API calls.
 - A blocked user cannot send messages to the blocker.
 - Users can report a message or conversation with a reason.
 - Message errors and network failures are communicated clearly.
@@ -670,4 +679,4 @@ The pilot should combine behavioural data with interviews. A high number of prof
 
 ---
 
-**Document status:** Version 1.2 draft. The initial alpha markets and a maximum of two active partnerships are agreed product decisions. Remaining product, legal, safety and technical decisions are still subject to review.
+**Document status:** Version 1.3 draft. The initial alpha markets, a maximum of two active partnerships, mandatory real profile photos and photo verification before connection or messaging are agreed product decisions. Remaining product, legal, safety and technical decisions are still subject to review.
