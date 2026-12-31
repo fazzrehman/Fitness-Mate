@@ -1,4 +1,4 @@
-# Fitness Mate clickable MVP prototype
+# Tandemove clickable MVP prototype
 
 A self-contained, mobile-first HTML prototype. No build step or dependencies required.
 
