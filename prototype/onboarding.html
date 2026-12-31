@@ -25,7 +25,7 @@ const steps=["About you","Fitness goals","Activities","Availability","Ideal part
 const $=id=>document.getElementById(id);
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function selected(arr,v){return arr.includes(v)?"selected":""}
-function toggle(key,v){let a=data[key];a.includes(v)?data[key]=a.filter(x=>x!==v):a.push(v);render()}
+function toggle(key,v){let a=data[key];if(a.includes(v)){data[key]=a.filter(x=>x!==v)}else{if(key==="goals"&&a.length>=2){alert("You can select up to two fitness goals.");return}a.push(v)}render()}
 function single(key,v){data[key]=v;render()}
 function choice(label,key,opts,multi=true,sub={}){return '<div class="field"><span class="question">'+label+'</span><div class="choices">'+opts.map(o=>'<button type="button" class="choice '+(multi?selected(data[key],o):data[key]===o?'selected':'')+'" data-key="'+key+'" data-value="'+esc(o)+'"><span>'+esc(o)+(sub[o]?'<small>'+sub[o]+'</small>':'')+'</span>'+(multi?(data[key].includes(o)?'<span class="tick">✓</span>':''):(data[key]===o?'<span class="tick">✓</span>':''))+'</button>').join("")+'</div></div>'}
 function pills(label,key,opts){return '<div class="field"><span class="question">'+label+'</span><div class="inline">'+opts.map(o=>'<button type="button" class="pill '+selected(data[key],o)+'" data-key="'+key+'" data-value="'+esc(o)+'">'+esc(o)+'</button>').join("")+'</div></div>'}
