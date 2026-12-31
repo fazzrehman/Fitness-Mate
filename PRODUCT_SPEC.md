@@ -1,7 +1,7 @@
 # Tandemove — Product Requirements & Functional Specification
 
 **Document:** Product Requirements Document (PRD) and Functional Specification  
-**Version:** 1.3  
+**Version:** 1.4  
 **Status:** Draft for product, design and engineering review  
 **Product:** Tandemove  
 **Tagline:** Better together. Stronger every day.  
@@ -330,7 +330,7 @@ A commitment contains:
 - Target frequency (for example, three sessions per week).
 - Planned days or flexible weekly target.
 - Online or in-person mode.
-- Check-in expectation.
+- Mutually agreed check-in cadence: after each workout or once per week.
 - Start date.
 - Optional notes.
 
@@ -356,8 +356,15 @@ A user may have up to two active one-to-one fitness partnerships at a time. A pa
 
 ### 7.8 Check-ins and accountability
 
-**FR-033 — Check-in submission (P0)**  
-A user can submit a check-in against an active commitment.
+**FR-033 — Partner check-in preference questionnaire (P0)**  
+When two users move from a mutual connection toward creating a partnership commitment, present a short questionnaire asking how they would like to check in:
+- **After each workout:** Each partner submits a brief check-in after a planned workout or activity.
+- **Weekly check-in:** Each partner submits one progress update during the agreed week.
+
+One partner proposes the cadence and the other must accept it as part of the commitment. The cadence is partnership-specific, not a global user setting. If the partners disagree, they can discuss and select another option before activating the commitment. Either partner can propose a cadence change later; it takes effect only after mutual acceptance.
+
+**FR-034 — Check-in submission (P0)**  
+A user can submit a check-in against an active commitment, following the mutually agreed cadence.
 
 Check-in options:
 - Completed planned activity.
@@ -366,20 +373,23 @@ Check-in options:
 - Need to reschedule.
 - Weekly progress note (optional).
 
-**FR-034 — Partner visibility (P0)**  
+**FR-035 — Partner visibility (P0)**  
 Both partners can see check-ins associated with their shared commitment.
 
-**FR-035 — Weekly summary (P1)**  
+**FR-036 — Weekly summary (P1)**  
 Show planned versus reported activity for the current week.
 
-**FR-036 — Supportive recovery (P0)**  
+**FR-037 — Supportive recovery (P0)**  
 When a session is missed, offer rescheduling or a supportive message. Do not shame, publicly rank or penalise the user.
 
-**FR-037 — Check-in editing (P1)**  
+**FR-038 — Check-in editing (P1)**  
 Allow a user to correct an accidental check-in, retaining an appropriate audit history.
 
 **Acceptance criteria**
 - Only a member of the partnership can submit or view its check-ins.
+- A partnership cannot become active until both users accept the same check-in cadence.
+- The check-in questionnaire is shown during partnership commitment setup, after mutual connection.
+- Users can choose different cadences for their separate partnerships.
 - A check-in records who submitted it and when.
 - The UI distinguishes self-reported activity from automatically verified activity.
 - Users can revise a plan without losing the historical record of previous check-ins.
@@ -619,7 +629,7 @@ These are initial alpha decisions and can be revisited using pilot evidence.
 2. **Profile identity:** Are real profile photos required, or are approved avatars sufficient for the alpha?
 3. **Gym and venue selection:** Should users enter gym names manually, or should we integrate a venue directory? How should parks and outdoor activities be represented?
 4. **Verification:** Is email or phone verification sufficient for the private alpha, or is optional enhanced verification needed?
-5. **Check-in cadence:** Should check-ins be session-based, weekly by default, or configurable by each partnership?
+5. **Check-in cadence details:** The alpha supports post-workout or weekly check-ins selected mutually during commitment setup. Validate whether additional cadence options are needed after pilot feedback.
 6. **Messaging and moderation:** Which content safeguards are required, who reviews reports, and what response-time targets can the alpha team realistically meet?
 7. **Privacy and retention:** What are the data retention, deletion and user-data access rules for Canada and the United States?
 8. **Alpha cohort balance:** How many active testers can we recruit in each city, and is there sufficient variety in schedules, activities and partner preferences to make discovery useful?
@@ -679,4 +689,4 @@ The pilot should combine behavioural data with interviews. A high number of prof
 
 ---
 
-**Document status:** Version 1.3 draft. The initial alpha markets, a maximum of two active partnerships, mandatory real profile photos and photo verification before connection or messaging are agreed product decisions. Remaining product, legal, safety and technical decisions are still subject to review.
+**Document status:** Version 1.4 draft. The initial alpha markets, a maximum of two active partnerships, mandatory real profile photos and photo verification before connection or messaging, and mutually agreed post-workout or weekly check-in cadence are agreed product decisions. Remaining product, legal, safety and technical decisions are still subject to review.
