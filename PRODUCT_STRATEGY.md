@@ -3,7 +3,7 @@
 **Document type:** Product strategy  
 **Status:** Draft for validation  
 **Working product name:** Fitness Mate  
-**Repository:** `fazzrehman/workout-macros-app` (planned rename to `fitness-mate`)  
+**Repository:** `fazzrehman/Fitness-Mate`  
 **Last updated:** 31 December 2026
 
 ---
@@ -18,7 +18,107 @@ The product borrows the ease of discovery and mutual matching from social/dating
 
 **Product promise:** Find someone who expects you to show up—and help them do the same.
 
-## 2. Problem and opportunity
+
+
+## 2. Evidence base: Is this a real and measurable problem?
+
+This section separates (a) the broad physical-activity participation problem, (b) evidence about maintaining activity and the role of social support, and (c) evidence that New Year's resolution adherence declines. These are related but not interchangeable. In particular, the available studies do **not** establish a universal gym-membership dropout rate or prove that a gym-buddy app will prevent dropout.
+
+### 2.1 Physical activity participation gap
+
+| Evidence | Finding | What it tells us |
+|---|---:|---|
+| US adults meeting aerobic activity guidelines, 2024 | **47.2%** | Fewer than half met the aerobic guideline in this national survey. |
+| US adults meeting both aerobic and muscle-strengthening guidelines, 2024 | **26.4%** | Around one in four met both guideline categories. |
+| US adults classified as inactive, 2024 | **26.2%** | A sizeable share reported no leisure-time aerobic activity. |
+
+Sources: US National Center for Health Statistics / CDC [2024 aerobic activity report](https://www.cdc.gov/nchs/products/databriefs/db555.htm); [CDC Active People, Healthy Nation data](https://www.cdc.gov/active-people-healthy-nation/php/data-research/); US Office of Disease Prevention and Health Promotion [Healthy People 2030 PA-05 data](https://odphp.health.gov/healthypeople/objectives-and-data/browse-objectives/physical-activity/increase-proportion-adults-who-do-enough-aerobic-and-muscle-strengthening-activity-pa-05/data).
+
+**Interpretation and limitation:** These are population-level physical-activity measures, not gym attendance or New Year's resolution dropout statistics. They establish the scale of the physical-activity participation challenge, but should not be presented as evidence that a particular percentage of gym members quit.
+
+### 2.2 New Year's resolutions: intent is common, adherence declines
+
+A peer-reviewed randomized study published in *PLOS ONE* on December 28, 2026 followed Swedish adults making New Year's resolutions over 12 months.
+
+- **629** participants were randomized; **554** completed baseline and entered an intervention group.
+- Exercise/fitness was the most common resolution category, representing **31.8%** of coded resolutions.
+- The longitudinal analysis included **5,110 monthly observations from 527 participants**; **453** had 12-month adherence data.
+- Self-reported adherence declined significantly over time.
+- In the complete-case analysis, the proportion meeting the study's 12-month success definition (self-rated adherence of at least 70%) was **57.8%** in control, **53.5%** in the one-time social-support prompt group, **56.4%** in the subgoals group and **70.1%** in the SMART-goal group. The overall difference was **not statistically significant** in that complete-case analysis.
+
+Source: Oscarsson, Rozental, Andersson & Carlbring (2026), [Brief interventions to support New Year's resolutions: A four-arm randomized controlled study with monthly follow-up over 12 months](https://doi.org/10.1371/journal.pone.0356164), *PLOS ONE*.
+
+**Interpretation and limitation:** This is direct evidence that adherence declines over time and that exercise/fitness is a common resolution. It does not mean 42.2% of gym-goers quit: the sample covered many resolution types, outcomes were self-reported, and the study's success threshold was specific to the research. Importantly, a one-time social-support prompt did not produce a statistically significant improvement over control. Fitness Mate therefore needs to test an ongoing, reciprocal relationship—not assume that simply assigning a buddy will work.
+
+### 2.3 Does exercising with another person help?
+
+A systematic review and meta-analysis of dyadic (two-person) interventions identified **69 studies**, with **59 studies** included in the main meta-analyses (72 independent comparisons). It found a **small positive effect** on physical activity compared with comparison conditions, including equivalent interventions aimed at individuals: **Hedges' g = 0.203 (95% CI 0.123–0.282)**. Shared goals and peer/friend pairs were associated with larger effects in most analyses. The authors also reported substantial heterogeneity, meaning effects varied across interventions and contexts.
+
+Source: Carr et al. (2019), [Dyadic interventions to promote physical activity and reduce sedentary behaviour: systematic review and meta-analysis](https://doi.org/10.1080/17437199.2018.1532312), *Health Psychology Review*.
+
+**Interpretation:** This supports testing partner-based activity, but the average effect is small and the interventions varied. It does not validate a swipe-based discovery product or establish which matching features create better outcomes.
+
+### 2.4 What helps people maintain activity?
+
+A 2024 systematic review and qualitative synthesis of adults' experiences of maintaining physical activity identified social support and accountability as recurring themes:
+
+- **46% of included studies** described companion support: people maintaining activity reported exercising with others.
+- **25% of included studies** described accountability/monitoring as a factor in continued participation.
+- Participants described not wanting to let an exercise partner down; some also found maintenance harder when monitoring or support stopped.
+
+Source: [Understanding Adults' Experiences and Perceptions of How to Maintain Physical Activity: A Systematic Review and Qualitative Synthesis](https://doi.org/10.1007/s12529-024-10335-w), *International Journal of Behavioral Medicine* (2024).
+
+**Interpretation and limitation:** These percentages refer to the proportion of studies in which themes appeared, not the percentage of adults who need a buddy or would use Fitness Mate. This is qualitative synthesis evidence about mechanisms and experiences, not a market-demand estimate.
+
+### 2.5 Fitness industry context
+
+The Health & Fitness Association's 2025 Global Fitness Industry Report summary reported that in 2024:
+- Global fitness-facility memberships increased **6% year over year**.
+- Industry revenue increased an average of **8%**.
+- The number of facilities increased nearly **4%**.
+- The report covered nearly 30 countries and five world regions.
+
+Source: Health & Fitness Association, [2025 Global Fitness Industry Report summary](https://www.healthandfitness.org/2025-global-fitness-industry-report-shows-record-growth-and-whats-next-for-the-market/) (published August 18, 2025).
+
+**Interpretation and limitation:** This indicates a growing commercial fitness ecosystem and potential distribution partners. It does not quantify the addressable market for a gym-partner matching app or prove consumer willingness to pay.
+
+### 2.6 What the evidence supports—and what remains unproven
+
+**Supported by available evidence**
+- Physical-activity participation remains a significant public-health challenge.
+- Exercise/fitness is a common New Year's resolution.
+- Resolution adherence tends to decline over time.
+- Companion support and accountability appear in research on maintaining physical activity.
+- Dyadic interventions show a small average positive effect on physical activity.
+
+**Not yet established**
+- A reliable global percentage of people who quit gyms after January, February or a specific number of weeks.
+- The proportion of people actively seeking a gym buddy or online accountability partner.
+- Whether users prefer one-to-one matching, groups, online-only or in-person partnerships.
+- Whether a dating-style discovery interface improves partner formation.
+- Whether Fitness Mate can improve 30-, 60- or 90-day exercise adherence.
+- Willingness to pay, acquisition costs, local match density and commercial viability.
+
+### 2.7 Product implications
+
+The research suggests five testable product bets:
+
+1. **Make partnerships ongoing, not one-off.** The recent New Year's resolution trial found no convincing additional long-term benefit from a single social-support prompt. Fitness Mate should test recurring mutual check-ins and shared commitments.
+2. **Match on shared goals and practical compatibility.** Dyadic research suggests shared target-oriented goals and peer/friend pairs can matter. Test schedule, goal and accountability-style compatibility rather than relying on proximity alone.
+3. **Support both companionship and accountability.** These appeared as distinct maintenance themes in the qualitative review. Let users choose whether they want someone to physically train with, someone to check in with, or both.
+4. **Design for lapses and recovery.** Adherence declines over time. A missed session should trigger a supportive, user-controlled re-planning flow—not guilt or punishment.
+5. **Measure behaviour, not app engagement alone.** Evaluate first workout/check-in, reciprocal weekly activity, missed-session recovery and partnership survival at 30/60/90 days.
+
+### 2.8 Recommended evidence gaps to close before scaling
+
+- Conduct 30–40 qualitative interviews across online-only, in-person and flexible partner preferences.
+- Survey a larger sample to quantify prior gym-buddy attempts, unmet needs, gender and safety preferences, and willingness to pay.
+- Run a controlled pilot comparing self-tracking alone with an ongoing partner model; predefine the activity outcome and report attrition.
+- Validate local supply density and match availability by city, schedule and preference segment.
+- Do not claim causal impact until a credible experiment demonstrates it.
+
+
+## 3. Problem and opportunity
 
 Many people want to become fitter, lose weight, build strength or exercise consistently. They may join a gym or start a programme with strong intentions, but maintaining the routine is difficult when motivation fades, schedules change or progress feels slow.
 
@@ -41,7 +141,7 @@ If people can discover and connect with compatible fitness partners—online or 
 
 This is a hypothesis to validate, not a proven causal claim.
 
-## 3. Product vision, mission and positioning
+## 4. Product vision, mission and positioning
 
 **Vision:** Make consistent physical activity easier by making it social.
 
@@ -62,7 +162,7 @@ This is a hypothesis to validate, not a proven causal claim.
 5. **Safety by design.** Trust, privacy and moderation are core product capabilities.
 6. **Start focused.** Prove the gym-partner use case before expanding to other activities.
 
-## 4. Target users and initial segment
+## 5. Target users and initial segment
 
 ### Primary launch segment
 
@@ -101,7 +201,7 @@ This is a starting segment for research, not a claim that other age groups are u
 - May be in a different city or country.
 - Values consistency and communication more than proximity.
 
-## 5. Core use cases
+## 6. Core use cases
 
 ### A. In-person gym partner
 Find someone who attends the same or nearby gym, has compatible training goals and has overlapping workout times. The pair can agree to train together and check in when one cannot attend.
@@ -117,7 +217,7 @@ Connect with a small number of people who share a goal or routine. Groups can su
 
 The MVP should prioritize one-to-one partnerships. Small groups can follow after the matching and safety foundations are proven.
 
-## 6. User experience and journey
+## 7. User experience and journey
 
 1. **Discover the product.** Understand that Fitness Mate is for platonic fitness partnerships, not dating.
 2. **Create an account.** Verify an email or phone number and complete essential profile information.
@@ -129,7 +229,7 @@ The MVP should prioritize one-to-one partnerships. Small groups can follow after
 8. **Check in and follow through.** Record sessions or confirm activity; celebrate consistency and support recovery after a lapse.
 9. **Continue, adjust or end.** Partners can change their commitment, pause, disconnect or look for a new partner.
 
-## 7. Profile and matching strategy
+## 8. Profile and matching strategy
 
 ### Profile attributes
 
@@ -191,7 +291,7 @@ Avoid implying scientific precision in a compatibility score. It is a recommenda
 
 Users may select more than one.
 
-## 8. Trust, safety, privacy and platonic positioning
+## 9. Trust, safety, privacy and platonic positioning
 
 Safety is a foundational requirement, especially because users may connect with people they have not met and may choose same-gender, different-gender or any-gender matching.
 
@@ -219,7 +319,7 @@ Allow users to choose the partner gender(s) they are comfortable matching with. 
 
 Track reports per active user, time to review reports, repeat-offender rate, block rate, verification completion and user-reported comfort. Safety metrics should be reviewed alongside growth metrics.
 
-## 9. MVP scope
+## 10. MVP scope
 
 ### Must have
 - Account creation and authentication.
@@ -254,7 +354,7 @@ Track reports per active user, time to review reports, repeat-offender rate, blo
 
 Do not build a full workout library or calorie tracker in the first release unless user research demonstrates that it is essential to partner formation or retention.
 
-## 10. Accountability experience
+## 11. Accountability experience
 
 The accountability system should support follow-through without creating shame or unhealthy pressure.
 
@@ -286,7 +386,7 @@ When a user misses planned sessions:
 
 Do not automatically disclose personal reasons or health information to a partner. Do not use public shaming, punitive streak resets or coercive notifications.
 
-## 11. Product metrics
+## 12. Product metrics
 
 ### North Star Metric
 
@@ -331,7 +431,7 @@ Define "active" precisely before launch. A possible definition is that both part
 
 Do not optimize solely for swipes, messages or time spent in the app. The desired outcome is a safe, mutually beneficial and sustained fitness partnership.
 
-## 12. Business model hypotheses
+## 13. Business model hypotheses
 
 Start with a freemium model and validate willingness to pay before committing to pricing.
 
@@ -356,7 +456,7 @@ Start with a freemium model and validate willingness to pay before committing to
 
 Avoid paywalling core safety features, reporting, blocking or basic partner communication. Do not sell precise location or sensitive personal data.
 
-## 13. Go-to-market strategy
+## 14. Go-to-market strategy
 
 ### Launch wedge
 
@@ -381,7 +481,7 @@ A potential pilot:
 
 Lead with consistency, compatibility and accountability—not dramatic transformation claims.
 
-## 14. Validation plan
+## 15. Validation plan
 
 Before investing in a full app, run a concierge MVP using a landing page, onboarding form and manual matching.
 
@@ -413,7 +513,7 @@ Measure match quality, first check-in or workout, reciprocal participation, part
 
 If targets are missed, investigate whether the issue is supply density, compatibility, trust, onboarding, partner expectations or follow-through before adding features.
 
-## 15. Competitive context
+## 16. Competitive context
 
 The broader market includes fitness trackers, social activity platforms, coaching apps and direct gym-partner discovery products. Examples to investigate include Strava, Fitbit, Freeletics, Noom, Spot Gym Buddy, Heda, Gymduoo, FitBud and Alongo.
 
@@ -427,7 +527,7 @@ This is a research shortlist, not a verified feature-by-feature competitive audi
 - Measure partnership longevity and recovery after missed sessions.
 - Build platonic trust and safety into the core experience.
 
-## 16. Key risks and mitigations
+## 17. Key risks and mitigations
 
 | Risk | Why it matters | Mitigation |
 |---|---|---|
@@ -440,7 +540,7 @@ This is a research shortlist, not a verified feature-by-feature competitive audi
 | Privacy concerns | Location and profile data are sensitive | Data minimization and granular controls |
 | Accountability feels punitive | Users feel guilt or pressure | Supportive prompts and user-controlled sharing |
 
-## 17. Roadmap
+## 18. Roadmap
 
 ### Stage 0 — Validate
 - User interviews.
@@ -478,7 +578,7 @@ This is a research shortlist, not a verified feature-by-feature competitive audi
 
 Roadmap sequencing should be driven by validation results, not dates alone.
 
-## 18. Open product decisions
+## 19. Open product decisions
 
 These decisions need user research and product experiments:
 1. Should the default be one-to-one matching, with groups as a secondary option?
@@ -490,7 +590,7 @@ These decisions need user research and product experiments:
 7. Which launch city and community can provide sufficient match density?
 8. What accountability actions define a meaningful active partnership?
 
-## 19. Product success definition
+## 20. Product success definition
 
 Fitness Mate is succeeding when users are not simply browsing profiles or logging workouts, but are forming safe, mutually supportive relationships that help them show up consistently.
 
