@@ -1,8 +1,8 @@
-# Fitness Mate — Product Strategy
+# Tandemove — Product Strategy
 
 **Document type:** Product strategy  
 **Status:** Draft for validation  
-**Working product name:** Fitness Mate  
+**Working product name:** Tandemove  
 **Repository:** `fazzrehman/Fitness-Mate`  
 **Last updated:** 31 December 2026
 
@@ -10,7 +10,7 @@
 
 ## 1. Executive summary
 
-Fitness Mate is a social discovery and accountability platform that helps people find compatible fitness partners and build consistent exercise habits together.
+Tandemove is a social discovery and accountability platform that helps people find compatible fitness partners and build consistent exercise habits together.
 
 Users can discover people who share their fitness goals, preferred workout schedule, training style and desired level of commitment. They can choose an **in-person gym partner**, an **online-only accountability partner**, or either. They can also choose whether they want a one-to-one partnership or a small group.
 
@@ -48,7 +48,7 @@ A peer-reviewed randomized study published in *PLOS ONE* on December 28, 2026 fo
 
 Source: Oscarsson, Rozental, Andersson & Carlbring (2026), [Brief interventions to support New Year's resolutions: A four-arm randomized controlled study with monthly follow-up over 12 months](https://doi.org/10.1371/journal.pone.0356164), *PLOS ONE*.
 
-**Interpretation and limitation:** This is direct evidence that adherence declines over time and that exercise/fitness is a common resolution. It does not mean 42.2% of gym-goers quit: the sample covered many resolution types, outcomes were self-reported, and the study's success threshold was specific to the research. Importantly, a one-time social-support prompt did not produce a statistically significant improvement over control. Fitness Mate therefore needs to test an ongoing, reciprocal relationship—not assume that simply assigning a buddy will work.
+**Interpretation and limitation:** This is direct evidence that adherence declines over time and that exercise/fitness is a common resolution. It does not mean 42.2% of gym-goers quit: the sample covered many resolution types, outcomes were self-reported, and the study's success threshold was specific to the research. Importantly, a one-time social-support prompt did not produce a statistically significant improvement over control. Tandemove therefore needs to test an ongoing, reciprocal relationship—not assume that simply assigning a buddy will work.
 
 ### 2.3 Does exercising with another person help?
 
@@ -68,7 +68,7 @@ A 2024 systematic review and qualitative synthesis of adults' experiences of mai
 
 Source: [Understanding Adults' Experiences and Perceptions of How to Maintain Physical Activity: A Systematic Review and Qualitative Synthesis](https://doi.org/10.1007/s12529-024-10335-w), *International Journal of Behavioral Medicine* (2024).
 
-**Interpretation and limitation:** These percentages refer to the proportion of studies in which themes appeared, not the percentage of adults who need a buddy or would use Fitness Mate. This is qualitative synthesis evidence about mechanisms and experiences, not a market-demand estimate.
+**Interpretation and limitation:** These percentages refer to the proportion of studies in which themes appeared, not the percentage of adults who need a buddy or would use Tandemove. This is qualitative synthesis evidence about mechanisms and experiences, not a market-demand estimate.
 
 ### 2.5 Fitness industry context
 
@@ -96,14 +96,14 @@ Source: Health & Fitness Association, [2025 Global Fitness Industry Report summa
 - The proportion of people actively seeking a gym buddy or online accountability partner.
 - Whether users prefer one-to-one matching, groups, online-only or in-person partnerships.
 - Whether a dating-style discovery interface improves partner formation.
-- Whether Fitness Mate can improve 30-, 60- or 90-day exercise adherence.
+- Whether Tandemove can improve 30-, 60- or 90-day exercise adherence.
 - Willingness to pay, acquisition costs, local match density and commercial viability.
 
 ### 2.7 Product implications
 
 The research suggests five testable product bets:
 
-1. **Make partnerships ongoing, not one-off.** The recent New Year's resolution trial found no convincing additional long-term benefit from a single social-support prompt. Fitness Mate should test recurring mutual check-ins and shared commitments.
+1. **Make partnerships ongoing, not one-off.** The recent New Year's resolution trial found no convincing additional long-term benefit from a single social-support prompt. Tandemove should test recurring mutual check-ins and shared commitments.
 2. **Match on shared goals and practical compatibility.** Dyadic research suggests shared target-oriented goals and peer/friend pairs can matter. Test schedule, goal and accountability-style compatibility rather than relying on proximity alone.
 3. **Support both companionship and accountability.** These appeared as distinct maintenance themes in the qualitative review. Let users choose whether they want someone to physically train with, someone to check in with, or both.
 4. **Design for lapses and recovery.** Adherence declines over time. A missed session should trigger a supportive, user-controlled re-planning flow—not guilt or punishment.
@@ -129,7 +129,7 @@ A common gap is the absence of a reliable social commitment:
 - Remote workers, newcomers and people without an established fitness network may not know where to find a suitable partner.
 - Fitness trackers record activity but do not necessarily create a mutually committed relationship.
 
-Fitness Mate addresses the partner-discovery and relationship layer. It does not assume that every user needs a trainer, a full workout programme or another tracking dashboard.
+Tandemove addresses the partner-discovery and relationship layer. It does not assume that every user needs a trainer, a full workout programme or another tracking dashboard.
 
 ### Problem statement
 
@@ -219,7 +219,7 @@ The MVP should prioritize one-to-one partnerships. Small groups can follow after
 
 ## 7. User experience and journey
 
-1. **Discover the product.** Understand that Fitness Mate is for platonic fitness partnerships, not dating.
+1. **Discover the product.** Understand that Tandemove is for platonic fitness partnerships, not dating.
 2. **Create an account.** Verify an email or phone number and complete essential profile information.
 3. **Build a fitness profile.** Select goals, activities, experience, schedule, preferred connection type, partner gender preferences and accountability style.
 4. **Discover compatible people.** Browse a curated set of profiles with clear reasons for compatibility.
@@ -297,7 +297,7 @@ Safety is a foundational requirement, especially because users may connect with 
 
 ### Product rules
 
-- State clearly that Fitness Mate is a platonic fitness platform.
+- State clearly that Tandemove is a platonic fitness platform.
 - Keep romantic/dating intent outside the product's purpose.
 - Make gender and partner preferences explicit, user-controlled and respectfully represented.
 - Do not expose exact live location, home address or precise movement history.
@@ -592,7 +592,7 @@ These decisions need user research and product experiments:
 
 ## 20. Product success definition
 
-Fitness Mate is succeeding when users are not simply browsing profiles or logging workouts, but are forming safe, mutually supportive relationships that help them show up consistently.
+Tandemove is succeeding when users are not simply browsing profiles or logging workouts, but are forming safe, mutually supportive relationships that help them show up consistently.
 
 The initial product should prove three things:
 1. People can find someone genuinely compatible.
