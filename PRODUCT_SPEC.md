@@ -1,7 +1,7 @@
 # Tandemove — Product Requirements & Functional Specification
 
 **Document:** Product Requirements Document (PRD) and Functional Specification  
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** Draft for product, design and engineering review  
 **Product:** Tandemove  
 **Tagline:** Better together. Stronger every day.  
@@ -61,7 +61,7 @@ This is a hypothesis to validate. The MVP must measure partnership activation an
 
 ### Primary initial segment
 
-Adults aged 18 or older who want to improve exercise consistency and are open to a platonic fitness partnership. The initial research segment may focus on adults approximately 25–45, but the product should not exclude other eligible adults without evidence.
+Adults aged 18 or older who want to improve exercise consistency and are open to a platonic fitness partnership. The initial private alpha will recruit a mixed-gender group of friends and trusted contacts across Toronto, Boston and New York City (NYC). The initial research segment may focus on adults approximately 25–45, but the product should not exclude other eligible adults without evidence.
 
 ### Initial private alpha markets
 
@@ -334,8 +334,10 @@ Either partner can propose a change. The updated commitment takes effect only af
 **FR-031 — Pause or end (P0)**  
 Either partner can pause or end a commitment. The other partner is informed without blame-oriented language.
 
-**FR-032 — Multiple partnerships (P1)**  
-Support more than one active partnership per user after validating the experience and operational implications. MVP may initially limit users to a small number of active one-to-one partnerships.
+**FR-032 — Multiple partnerships (P0)**  
+A user may have up to two active one-to-one fitness partnerships at a time. A partnership counts toward this limit once its commitment is mutually accepted and active. Pending connection requests and mutual connections without an active commitment do not count. A paused partnership continues to count toward the two-partner limit until it is ended.
+
+**Rationale:** Two partnerships allow users to pursue different activities or accountability needs while keeping the initial experience focused and manageable. Validate this limit during the alpha.
 
 **Acceptance criteria**
 - A commitment cannot become active with only one person's approval.
@@ -668,4 +670,4 @@ The pilot should combine behavioural data with interviews. A high number of prof
 
 ---
 
-**Document status:** Version 1.0 draft. This specification is a product baseline for review, not a claim that all product, legal, safety or technical decisions are final.
+**Document status:** Version 1.2 draft. The initial alpha markets and a maximum of two active partnerships are agreed product decisions. Remaining product, legal, safety and technical decisions are still subject to review.
