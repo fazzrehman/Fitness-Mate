@@ -382,7 +382,7 @@ Show planned versus reported activity for the current week.
 **FR-037 — Supportive recovery (P0)**  
 When a session is missed, offer rescheduling or a supportive message. Do not shame, publicly rank or penalise the user.
 
-**FR-038 — Check-in editing (P1)**  
+**FR-039 — Check-in editing (P1)**  
 Allow a user to correct an accidental check-in, retaining an appropriate audit history.
 
 **Acceptance criteria**
@@ -396,19 +396,19 @@ Allow a user to correct an accidental check-in, retaining an appropriate audit h
 
 ### 7.9 Trust, safety and moderation
 
-**FR-038 — Report user (P0)**  
+**FR-039 — Report user (P0)**  
 Users can report profiles, messages or inappropriate behaviour with a reason and optional description.
 
-**FR-039 — Block user (P0)**  
+**FR-040 — Block user (P0)**  
 Users can block another user from profiles and conversations.
 
-**FR-040 — Safety information (P0)**  
+**FR-041 — Safety information (P0)**  
 Provide safety guidance for meeting someone in person, including meeting in public and avoiding unnecessary disclosure of personal details.
 
-**FR-041 — Profile moderation (P0)**  
+**FR-042 — Profile moderation (P0)**  
 Provide a basic operational process to review reports, hide content and suspend accounts.
 
-**FR-042 — Platonic positioning (P0)**  
+**FR-043 — Platonic positioning (P0)**  
 Clearly communicate that Tandemove is for platonic fitness partnerships. Dating solicitation and harassment are not acceptable.
 
 **Acceptance criteria**
@@ -419,7 +419,7 @@ Clearly communicate that Tandemove is for platonic fitness partnerships. Dating 
 
 ### 7.10 Notifications
 
-**FR-043 — Essential notifications (P0)**  
+**FR-044 — Essential notifications (P0)**  
 Support in-app notifications for:
 - New connection request.
 - Request accepted.
@@ -427,10 +427,10 @@ Support in-app notifications for:
 - Commitment proposed or updated.
 - Partner check-in submitted.
 
-**FR-044 — Notification preferences (P1)**  
+**FR-045 — Notification preferences (P1)**  
 Users can control non-essential notification categories and quiet hours.
 
-**FR-045 — Push and email delivery (P1)**  
+**FR-046 — Push and email delivery (P1)**  
 Push and email notifications may be added after the core in-app notification flow is validated.
 
 **Acceptance criteria**
