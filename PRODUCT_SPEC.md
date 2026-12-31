@@ -1,7 +1,7 @@
 # Tandemove — Product Requirements & Functional Specification
 
 **Document:** Product Requirements Document (PRD) and Functional Specification  
-**Version:** 1.4  
+**Version:** 1.5  
 **Status:** Draft for product, design and engineering review  
 **Product:** Tandemove  
 **Tagline:** Better together. Stronger every day.  
@@ -144,7 +144,7 @@ Priority definitions:
 Users must be able to create an account using an email address or supported phone-based authentication.
 
 **FR-002 — Age eligibility (P0)**  
-Users must confirm they are at least 18 years old. Underage accounts must not be permitted.
+Users must confirm they are at least 18 years old through an explicit age-attestation step. Do not collect date of birth for the MVP. Photo verification confirms that the profile photo matches a live person; it must not be treated as proof of age unless a future verification provider explicitly supplies a validated age-assurance capability. Underage accounts must not be permitted.
 
 **FR-003 — Verification (P0)**  
 Users must verify the selected email or phone channel before sending connection requests, accepting requests or messaging. Unverified users may browse discovery profiles in read-only mode after completing the minimum account and age-eligibility steps.
@@ -167,7 +167,7 @@ Users must provide the minimum information required to generate useful recommend
 
 Required profile fields:
 - Display name.
-- Age or age band, subject to privacy design.
+- Optional age range for display and matching, if the user chooses to provide it. Do not collect or display date of birth.
 - A genuine, recent photo of the user (mandatory; avatars, stock images and images of other people are not permitted).
 - Completed photo-based identity verification (mandatory before connecting or messaging).
 - City or broad area.
@@ -199,6 +199,7 @@ Collect only information needed for discovery, safety and the service. Do not ex
 
 **Acceptance criteria**
 - A user can save a partial profile and see which required fields remain.
+- The user must explicitly attest to being 18 or older; date of birth is not requested or stored for the MVP.
 - Users can browse eligible discovery profiles before photo verification, but cannot send or accept connection requests, become an active connection, or send messages until photo verification is successful.
 - Only photo-verified users can be shown as connectable profiles in discovery.
 - Verification failure or pending status provides a clear retry or support path and does not expose the verification selfie publicly.
@@ -689,4 +690,4 @@ The pilot should combine behavioural data with interviews. A high number of prof
 
 ---
 
-**Document status:** Version 1.4 draft. The initial alpha markets, a maximum of two active partnerships, mandatory real profile photos and photo verification before connection or messaging, and mutually agreed post-workout or weekly check-in cadence are agreed product decisions. Remaining product, legal, safety and technical decisions are still subject to review.
+**Document status:** Version 1.5 draft. The initial alpha markets, a maximum of two active partnerships, mandatory real profile photos and photo verification before connection or messaging, mutually agreed post-workout or weekly check-in cadence, and no date-of-birth collection are agreed product decisions. Remaining product, legal, safety and technical decisions are still subject to review.
