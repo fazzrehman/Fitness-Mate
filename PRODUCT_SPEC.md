@@ -1,7 +1,7 @@
 # Tandemove — Product Requirements & Functional Specification
 
 **Document:** Product Requirements Document (PRD) and Functional Specification  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Draft for product, design and engineering review  
 **Product:** Tandemove  
 **Tagline:** Better together. Stronger every day.  
@@ -62,6 +62,22 @@ This is a hypothesis to validate. The MVP must measure partnership activation an
 ### Primary initial segment
 
 Adults aged 18 or older who want to improve exercise consistency and are open to a platonic fitness partnership. The initial research segment may focus on adults approximately 25–45, but the product should not exclude other eligible adults without evidence.
+
+### Initial private alpha markets
+
+The first invite-only alpha will recruit a mixed-gender group of friends and trusted contacts in:
+- Toronto, Canada.
+- Boston, Massachusetts, USA.
+- New York City, New York, USA.
+
+The three-city approach uses the founder's existing networks to recruit early testers and validate the core experience without a broad paid acquisition effort. The initial cohort is a product-learning sample, not a representative market sample.
+
+**Initial discovery rules:**
+- In-person recommendations should be limited to the same city and a reasonable local area.
+- Online-only recommendations may span all three alpha cities.
+- Online matching should account for time-zone overlap, language and availability.
+- Users' explicit partner preferences and consent determine eligibility. A mixed-gender tester cohort does not mean every user is automatically open to matching with every gender.
+- Track supply and matching outcomes separately by city and partnership mode so weak local density is visible.
 
 ### Key user needs
 
@@ -159,7 +175,7 @@ Required profile fields:
 - Available days and time windows.
 - Partnership mode: in-person, online or either.
 - Preferred accountability style.
-- Partner preference settings.
+- Optional partner preference settings, including inclusive gender preferences where selected by the user.
 
 Optional fields:
 - Gym or preferred public workout venue.
@@ -525,6 +541,8 @@ Use pseudonymous internal identifiers where possible. Do not place message text,
 
 ### Release 1 — Private alpha
 
+- Invite-only cohort recruited in Toronto, Boston and New York City.
+- Mixed-gender tester recruitment, with matching controlled by each user's explicit preferences and consent.
 - Registration and age eligibility.
 - Basic profile onboarding and editing.
 - Discovery and filters.
@@ -573,20 +591,30 @@ The MVP is ready for a controlled pilot when:
 
 Do not use arbitrary engagement targets as proof of product-market fit. Establish baseline conversion and retention during a small pilot, then set evidence-based targets.
 
-## 14. Open product decisions
+## 14. Product decisions and remaining open questions
 
-The following decisions should be resolved through user research or technical discovery before implementation is finalised:
+### 14.1 Decisions made for the initial alpha
 
-1. Launch geography and initial city density.
-2. Whether users can select partner gender preferences and how to support inclusive, legally appropriate matching.
-3. Whether the first release allows one or multiple active partnerships.
-4. Whether profile photos are mandatory or approved avatars are sufficient.
-5. Whether gym selection uses a venue directory or user-entered gym names.
-6. Which verification level is appropriate for a private alpha.
-7. Whether check-ins are daily, session-based or weekly by default.
-8. Which messaging safeguards and moderation service levels are required.
-9. Data retention and deletion policy by jurisdiction.
-10. Whether users can discover profiles outside their selected city for online partnerships.
+1. **Launch geography:** Toronto, Boston and New York City.
+2. **Alpha cohort:** A mixed-gender, invite-only group recruited through the founder's existing friend networks.
+3. **Online discovery:** Online-only partnerships can connect users across the three alpha cities; in-person discovery remains local to the user's city and reasonable area.
+4. **Partner preferences:** Matching must respect each user's explicit partner preferences and consent. Mixed-gender recruitment does not imply universal cross-gender matching eligibility.
+
+These are initial alpha decisions and can be revisited using pilot evidence.
+
+### 14.2 Remaining open questions
+
+1. **Active partnerships:** Should the first release allow one active partnership or a maximum of two?
+2. **Profile identity:** Are real profile photos required, or are approved avatars sufficient for the alpha?
+3. **Gym and venue selection:** Should users enter gym names manually, or should we integrate a venue directory? How should parks and outdoor activities be represented?
+4. **Verification:** Is email or phone verification sufficient for the private alpha, or is optional enhanced verification needed?
+5. **Check-in cadence:** Should check-ins be session-based, weekly by default, or configurable by each partnership?
+6. **Messaging and moderation:** Which content safeguards are required, who reviews reports, and what response-time targets can the alpha team realistically meet?
+7. **Privacy and retention:** What are the data retention, deletion and user-data access rules for Canada and the United States?
+8. **Alpha cohort balance:** How many active testers can we recruit in each city, and is there sufficient variety in schedules, activities and partner preferences to make discovery useful?
+9. **Gender preference UX:** What inclusive options and visibility controls should be offered, and how should we handle users whose preferences create very small candidate pools?
+
+Do not treat the initial friend cohort as evidence of broad market demand. Validate match quality, safety and reciprocal partnership behaviour before expanding.
 
 ## 15. Risks and mitigations
 
