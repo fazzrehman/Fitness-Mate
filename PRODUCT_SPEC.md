@@ -382,7 +382,7 @@ Show planned versus reported activity for the current week.
 **FR-037 — Supportive recovery (P0)**  
 When a session is missed, offer rescheduling or a supportive message. Do not shame, publicly rank or penalise the user.
 
-**FR-039 — Check-in editing (P1)**  
+**FR-038 — Check-in editing (P1)**  
 Allow a user to correct an accidental check-in, retaining an appropriate audit history.
 
 **Acceptance criteria**
